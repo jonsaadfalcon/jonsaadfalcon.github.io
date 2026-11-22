@@ -3,6 +3,13 @@
 # Excludes the Stanford paper itself, the Hazy Research blog post,
 # intelligence-per-watt.ai, and intelligenceperwatt.com.
 
+- publisher: Thinking Machines Lab
+  title: "Introducing Inkling 2 Mini"
+  date: "Nov. 2026"
+  url: https://thinkingmachines.ai/news/inkling-2-mini/
+  category: industry
+  featured: true
+
 - publisher: Financial Times (Richard Waters)
   title: "How big is the open-model threat to AI hyperscalers?"
   date: "Sep. 2026"

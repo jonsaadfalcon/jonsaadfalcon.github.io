@@ -73,6 +73,8 @@ P2. **Saad-Falcon, Jon**, Narayan, A., Akengin, O., Griffin, W., Shandilya, H., 
 
 P3. Kang, H., Suresh, T., **Saad-Falcon, Jon** & Mirhoseini, A. *TRACE: Capability-Targeted Agentic Training.* 2026. https://arxiv.org/abs/2604.05336
 
+P4. Zeinali, A., **Saad-Falcon, Jon**, Narayan, A., Abbasi, M., Hartley, J. S., Hennessy, J., Ré, C. & Mirhoseini, A. *Joules-to-GDP: How Much Economic Value Do AI Systems Produce per Unit of Energy?* 2026. https://arxiv.org/abs/2610.30858
+
 ### Peer-reviewed Conference Proceedings
 
 C1. **Saad-Falcon, Jon**, Buchanan, E. K., Chen, M. F., Huang, T.-H., McLaughlin, B., Bhathal, T., Zhu, S., Athiwaratkun, B., Sala, F., Linderman, S., Mirhoseini, A. & Re, C. *Weaver: Shrinking the Generation-Verification Gap with Weak Verifiers.* NeurIPS 2025. https://arxiv.org/abs/2506.18203

@@ -94,6 +94,17 @@ title: Home
 <div class="section">
   <h2 class="section-title">In the News</h2>
   <ul class="pub-list">
+    {% for item in site.data.joules-to-gdp-coverage %}
+      {% if item.featured %}
+      <li class="pub-item">
+        <div class="pub-title">{{ item.title }}</div>
+        <div class="pub-venue" style="font-style: normal;">{{ item.publisher }} &middot; {{ item.date }} &middot; <em>Joules-to-GDP</em></div>
+        <div class="pub-links">
+          <a class="pub-link" href="{{ item.url }}" target="_blank">read</a>
+        </div>
+      </li>
+      {% endif %}
+    {% endfor %}
     {% for item in site.data.openjarvis-coverage %}
       {% if item.featured %}
       <li class="pub-item">

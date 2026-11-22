@@ -1,0 +1,17 @@
+# Coverage and adoption of "Joules-to-GDP: How Much Economic Value
+# Do AI Systems Produce per Unit of Energy?" (Zeinali, Saad-Falcon,
+# Narayan, et al., arXiv 2610.30858, Oct 2026).
+
+- publisher: Snorkel AI
+  title: "Joules-to-GDP: Measuring the economic value of AI per unit of energy"
+  date: "Nov. 2026"
+  url: https://snorkel.ai/blog/joules-to-gdp-measuring-the-economic-value-of-ai-per-unit-of-energy/
+  category: industry
+  featured: true
+
+- publisher: Runtime Wire
+  title: "Stanford Joules-to-GDP finds Gemma 4 returns 2.5x more value per joule than GLM 5.2"
+  date: "Nov. 2026"
+  url: https://runtimewire.com/article/stanford-joules-to-gdp-gemma-4-glm-5-2-value-per-joule
+  category: industry
+  featured: false
