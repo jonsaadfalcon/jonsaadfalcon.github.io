@@ -1,6 +1,13 @@
 # Coverage and adoption of "OpenJarvis: Personal AI, On Personal Devices"
 # (Saad-Falcon, Narayan, et al., 2026).
 
+- publisher: Communications of the ACM (CACM)
+  title: "Could Small Language Models Be the Future of AI?"
+  date: "Dec. 2026"
+  url: https://cacm.acm.org/news/could-small-language-models-be-the-future-of-ai/
+  category: industry
+  featured: false  # featured on homepage via the IPW listing to avoid dup
+
 - publisher: Foundation Capital
   title: "Maximizing Intelligence per Watt (Podcast with Avanika Narayan & Jon Saad-Falcon)"
   date: "Jul. 2026"

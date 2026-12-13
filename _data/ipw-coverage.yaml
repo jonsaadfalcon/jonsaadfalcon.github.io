@@ -3,6 +3,13 @@
 # Excludes the Stanford paper itself, the Hazy Research blog post,
 # intelligence-per-watt.ai, and intelligenceperwatt.com.
 
+- publisher: Communications of the ACM (CACM)
+  title: "Could Small Language Models Be the Future of AI?"
+  date: "Dec. 2026"
+  url: https://cacm.acm.org/news/could-small-language-models-be-the-future-of-ai/
+  category: industry
+  featured: true
+
 - publisher: Thinking Machines Lab
   title: "Introducing Inkling 2 Mini"
   date: "Nov. 2026"
