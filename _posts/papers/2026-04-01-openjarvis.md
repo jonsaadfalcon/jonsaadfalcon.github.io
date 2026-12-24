@@ -18,15 +18,15 @@ authors:
   - Chuan Li
   - Christopher Ré
   - Azalia Mirhoseini
-venue: Preprint
-year: 2026
+venue: ICLR
+year: 2027
 url: /papers/openjarvis
 pdf: https://arxiv.org/abs/2605.17172
 blog: https://scalingintelligence.stanford.edu/blogs/openjarvis/
 code: https://github.com/open-jarvis/OpenJarvis
 demo: https://openjarvis.stanford.edu/
 image: /images/papers/openjarvis_image.png
-type: preprint
+type: conference
 featured: true
 feature-order: 0
 feature-title: "OpenJarvis"
